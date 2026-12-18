@@ -1,0 +1,2 @@
+D 1 rahul 3 600
+A 2 priya 0 799
