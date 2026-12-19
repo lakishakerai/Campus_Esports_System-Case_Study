@@ -1,6 +1,6 @@
-# Campus Clash 2026
+# Campus ESports System
 
-Hello! This is my Campus Clash 2026 assignment. I have worked on this project using C and C++.
+Hello! This is my Campus ESports System assignment. I have worked on this project using C and C++.
 
 There are three tasks in the C program and three tasks in the C++ program. I have combined the related tasks into one program.
 
